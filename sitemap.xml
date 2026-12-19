@@ -7,7 +7,6 @@
   <url><loc>https://seeratellahi122-coder.github.io/allcalc-pro/terms.html</loc></url>
   <url><loc>https://seeratellahi122-coder.github.io/allcalc-pro/disclaimer.html</loc></url>
   <url><loc>https://seeratellahi122-coder.github.io/allcalc-pro/calculators/math/</loc></url>
-  <url><loc>https://seeratellahi122-coder.github.io/allcalc-pro/calculators/finance/</loc></url>
   <url><loc>https://seeratellahi122-coder.github.io/allcalc-pro/calculators/math/percentage-calculator.html</loc></url>
   <url><loc>https://seeratellahi122-coder.github.io/allcalc-pro/calculators/math/fraction-simplifier.html</loc></url>
   <url><loc>https://seeratellahi122-coder.github.io/allcalc-pro/calculators/math/average-calculator.html</loc></url>
@@ -18,6 +17,7 @@
   <url><loc>https://seeratellahi122-coder.github.io/allcalc-pro/calculators/math/exponent-calculator.html</loc></url>
   <url><loc>https://seeratellahi122-coder.github.io/allcalc-pro/calculators/math/rounding-calculator.html</loc></url>
   <url><loc>https://seeratellahi122-coder.github.io/allcalc-pro/calculators/math/random-number-generator.html</loc></url>
+  <url><loc>https://seeratellahi122-coder.github.io/allcalc-pro/calculators/finance/</loc></url>
   <url><loc>https://seeratellahi122-coder.github.io/allcalc-pro/calculators/finance/loan-payment-calculator.html</loc></url>
   <url><loc>https://seeratellahi122-coder.github.io/allcalc-pro/calculators/finance/simple-interest-calculator.html</loc></url>
   <url><loc>https://seeratellahi122-coder.github.io/allcalc-pro/calculators/finance/compound-interest-calculator.html</loc></url>
@@ -28,4 +28,13 @@
   <url><loc>https://seeratellahi122-coder.github.io/allcalc-pro/calculators/finance/profit-margin-calculator.html</loc></url>
   <url><loc>https://seeratellahi122-coder.github.io/allcalc-pro/calculators/finance/hourly-pay-calculator.html</loc></url>
   <url><loc>https://seeratellahi122-coder.github.io/allcalc-pro/calculators/finance/currency-converter-calculator.html</loc></url>
+  <url><loc>https://seeratellahi122-coder.github.io/allcalc-pro/calculators/health/</loc></url>
+  <url><loc>https://seeratellahi122-coder.github.io/allcalc-pro/calculators/health/bmi-calculator.html</loc></url>
+  <url><loc>https://seeratellahi122-coder.github.io/allcalc-pro/calculators/health/bmr-calculator.html</loc></url>
+  <url><loc>https://seeratellahi122-coder.github.io/allcalc-pro/calculators/health/daily-calorie-needs-calculator.html</loc></url>
+  <url><loc>https://seeratellahi122-coder.github.io/allcalc-pro/calculators/health/ideal-weight-calculator.html</loc></url>
+  <url><loc>https://seeratellahi122-coder.github.io/allcalc-pro/calculators/health/body-fat-estimator.html</loc></url>
+  <url><loc>https://seeratellahi122-coder.github.io/allcalc-pro/calculators/health/waist-to-height-ratio-calculator.html</loc></url>
+  <url><loc>https://seeratellahi122-coder.github.io/allcalc-pro/calculators/health/target-heart-rate-calculator.html</loc></url>
+  <url><loc>https://seeratellahi122-coder.github.io/allcalc-pro/calculators/health/running-pace-calculator.html</loc></url>
 </urlset>
